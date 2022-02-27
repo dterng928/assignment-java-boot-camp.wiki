@@ -4,30 +4,28 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 
 ### 1. ค้นหา product ด้วยชื่อ "Flowflex" ผลลัพธ์ที่ได้คือ
 ```
-{
-    products:[
-        {
-            "id" : "1",
-            "name": "Flowflex",
-            "price": "95"
-        },
-        {
-            "id" : "2",
-            "name": "Set 10 Flowflex",
-            "price": "1350"
-        },
-        {
-            "id" : "3",
-            "name": "Set 10 Flowflex",
-            "price": "650"
-        }
-    ]
-}
+[
+   {
+      "id":"1",
+      "name":"Flowflex",
+      "price":"95"
+   },
+   {
+      "id":"2",
+      "name":"Set 10 Flowflex",
+      "price":"1350"
+   },
+   {
+      "id":"3",
+      "name":"Set 10 Flowflex",
+      "price":"650"
+   }
+]
 ```
 
 ### 2. user ทำการเลือก product "Flowflex 2:1" website แสดงข้อมูลสินค้าดังนี้
 ```
-product:{
+{
     "id" : "1",
     "sku": "3438825297_TH-11111021111",
     "name": "Flowflex 2:1",
