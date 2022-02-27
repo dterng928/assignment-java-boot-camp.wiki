@@ -4,7 +4,7 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 
 ### 1. ค้นหา product ด้วยชื่อ "Flowflex" ผลลัพธ์ที่ได้คือ
 ```
-items:[
+products:[
     {
         "id" : "1",
         "name": "Flowflex",
