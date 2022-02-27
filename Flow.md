@@ -30,7 +30,7 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
     "sku": "3438825297_TH-11111021111",
     "name": "Flowflex 2:1",
     "brand": "flowflex",
-    "price": 95
+    "price": 95.0
 }
 ```
 
