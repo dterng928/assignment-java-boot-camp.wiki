@@ -7,7 +7,7 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 [
    {
       "id":1,
-      "name":"Flowflex",
+      "name":"Flowflex 2:1",
       "price":95.0
    },
    {
