@@ -6,19 +6,19 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 ```
 [
    {
-      "id":"1",
+      "id":1,
       "name":"Flowflex",
-      "price":"95"
+      "price":95.0
    },
    {
-      "id":"2",
+      "id":2,
       "name":"Set 10 Flowflex",
-      "price":"1350"
+      "price":1350.0
    },
    {
-      "id":"3",
+      "id":3,
       "name":"Set 10 Flowflex",
-      "price":"650"
+      "price":650.0
    }
 ]
 ```
@@ -26,11 +26,11 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 ### 2. user ทำการเลือก product "Flowflex 2:1" website แสดงข้อมูลสินค้าดังนี้
 ```
 {
-    "id" : "1",
+    "id" : 1,
     "sku": "3438825297_TH-11111021111",
     "name": "Flowflex 2:1",
     "brand": "flowflex",
-    "price": "95"
+    "price": 95
 }
 ```
 
