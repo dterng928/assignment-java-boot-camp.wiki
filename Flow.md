@@ -3,6 +3,13 @@
 flow นี้เป็น flow ของระบบ [E-commerce system](https://github.com/up1/course_microservices-3-days/blob/master/slide/01-DESIGN-MICROSERVICE-WORKSHOP.pdf) **โดยที่ user หรือบุคคลที่ใช้งานได้ทำการlogin หรือเป็นสมาชิกของระบบอยู่แล้ว**
 
 ### 1. ค้นหา product ด้วยชื่อ "Flowflex" ผลลัพธ์ที่ได้คือ
+
+|Method|Url|Description|
+|---|---|---|
+|Get|productlist/Flowflex|ดึง product ทุกอันที่มีคำว่า Flowflex|
+
+**Response Body**
+
 ```
 [
    {
@@ -24,6 +31,13 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 ```
 
 ### 2. user ทำการเลือก product "Flowflex 2:1" website แสดงข้อมูลสินค้าดังนี้
+
+|Method|Url|Description|
+|---|---|---|
+|Get|product/1|ดึงรายละเอียดของ product id 1|
+
+**Response Body**
+
 ```
 {
     "status": "SUCCESS",
