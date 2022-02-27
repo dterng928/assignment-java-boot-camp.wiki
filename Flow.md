@@ -26,6 +26,7 @@ flow นี้เป็น flow ของระบบ [E-commerce system](https:
 ### 2. user ทำการเลือก product "Flowflex 2:1" website แสดงข้อมูลสินค้าดังนี้
 ```
 {
+    "status": "SUCCESS",
     "id" : 1,
     "sku": "3438825297_TH-11111021111",
     "name": "Flowflex 2:1",
